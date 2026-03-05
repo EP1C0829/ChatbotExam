@@ -1,7 +1,7 @@
 {
     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
     "type": "AdaptiveCard",
-    "version": "1.3",
+    "version": "1.2",
     "body": [
         {
             "type": "TextBlock",
@@ -21,9 +21,7 @@
         {
             "type": "Input.Text",
             "id": "name",
-            "placeholder": "e.g. Juan Dela Cruz",
-            "isRequired": true,
-            "errorMessage": "Please enter your name"
+            "placeholder": "e.g. Juan Dela Cruz"
         },
         {
             "type": "TextBlock",
@@ -36,9 +34,7 @@
         {
             "type": "Input.Text",
             "id": "mobile",
-            "placeholder": "e.g. 09171234567",
-            "isRequired": true,
-            "errorMessage": "Please enter your mobile number"
+            "placeholder": "e.g. 09171234567"
         },
         {
             "type": "TextBlock",
@@ -52,9 +48,7 @@
             "type": "Input.Text",
             "id": "address",
             "placeholder": "e.g. 123 Rizal St, Manila",
-            "isMultiline": true,
-            "isRequired": true,
-            "errorMessage": "Please enter your address"
+            "isMultiline": true
         }
     ],
     "actions": [
