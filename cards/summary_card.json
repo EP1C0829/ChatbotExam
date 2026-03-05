@@ -1,0 +1,53 @@
+{
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "type": "AdaptiveCard",
+    "version": "1.3",
+    "body": [
+        {
+            "type": "TextBlock",
+            "size": "Medium",
+            "weight": "Bolder",
+            "text": "Here's what you gave me:",
+            "wrap": true
+        },
+        {
+            "type": "FactSet",
+            "facts": [
+                {
+                    "title": "Name",
+                    "value": "{name}"
+                },
+                {
+                    "title": "Mobile",
+                    "value": "{mobile}"
+                },
+                {
+                    "title": "Address",
+                    "value": "{address}"
+                }
+            ]
+        },
+        {
+            "type": "TextBlock",
+            "text": "Does this look right?",
+            "wrap": true,
+            "spacing": "Medium"
+        }
+    ],
+    "actions": [
+        {
+            "type": "Action.Submit",
+            "title": "Yes, looks good!",
+            "data": {
+                "action": "confirm_yes"
+            }
+        },
+        {
+            "type": "Action.Submit",
+            "title": "No, let me fix it",
+            "data": {
+                "action": "confirm_no"
+            }
+        }
+    ]
+}
